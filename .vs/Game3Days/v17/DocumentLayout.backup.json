@@ -3,11 +3,19 @@
   "WorkspaceRootPath": "C:\\Users\\312\\My project\\Game3Days\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F46161DC-CEEB-3BB4-F2DC-A8D2CE4DF692}|Assembly-CSharp.csproj|c:\\users\\312\\my project\\game3days\\assets\\scripts\\obstaclemove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F46161DC-CEEB-3BB4-F2DC-A8D2CE4DF692}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\obstaclemove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F46161DC-CEEB-3BB4-F2DC-A8D2CE4DF692}|Assembly-CSharp.csproj|c:\\users\\312\\my project\\game3days\\assets\\scripts\\score.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F46161DC-CEEB-3BB4-F2DC-A8D2CE4DF692}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\score.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F46161DC-CEEB-3BB4-F2DC-A8D2CE4DF692}|Assembly-CSharp.csproj|c:\\users\\312\\my project\\game3days\\assets\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{F46161DC-CEEB-3BB4-F2DC-A8D2CE4DF692}|Assembly-CSharp.csproj|c:\\users\\312\\my project\\game3days\\assets\\scripts\\spawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F46161DC-CEEB-3BB4-F2DC-A8D2CE4DF692}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\spawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F46161DC-CEEB-3BB4-F2DC-A8D2CE4DF692}|Assembly-CSharp.csproj|C:\\Users\\312\\My project\\Game3Days\\assets\\scripts\\obstaclemover.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F46161DC-CEEB-3BB4-F2DC-A8D2CE4DF692}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\obstaclemover.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F46161DC-CEEB-3BB4-F2DC-A8D2CE4DF692}|Assembly-CSharp.csproj|C:\\Users\\312\\My project\\Game3Days\\assets\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F46161DC-CEEB-3BB4-F2DC-A8D2CE4DF692}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -23,19 +31,44 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "ObstacleMove.cs",
-              "DocumentMoniker": "C:\\Users\\312\\My project\\Game3Days\\Assets\\Scripts\\ObstacleMove.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\ObstacleMove.cs",
-              "ToolTip": "C:\\Users\\312\\My project\\Game3Days\\Assets\\Scripts\\ObstacleMove.cs",
-              "RelativeToolTip": "Assets\\Scripts\\ObstacleMove.cs",
+              "Title": "Score.cs",
+              "DocumentMoniker": "C:\\Users\\312\\My project\\Game3Days\\Assets\\Scripts\\Score.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Score.cs",
+              "ToolTip": "C:\\Users\\312\\My project\\Game3Days\\Assets\\Scripts\\Score.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Score.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-06T06:21:24.641Z",
+              "WhenOpened": "2026-04-08T09:51:24.639Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Spawner.cs",
+              "DocumentMoniker": "C:\\Users\\312\\My project\\Game3Days\\Assets\\Scripts\\Spawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Spawner.cs",
+              "ToolTip": "C:\\Users\\312\\My project\\Game3Days\\Assets\\Scripts\\Spawner.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Spawner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T09:47:10.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ObstacleMover.cs",
+              "DocumentMoniker": "C:\\Users\\312\\My project\\Game3Days\\Assets\\Scripts\\ObstacleMover.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ObstacleMover.cs",
+              "ToolTip": "C:\\Users\\312\\My project\\Game3Days\\Assets\\Scripts\\ObstacleMover.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ObstacleMover.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T09:45:15.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "PlayerController.cs",
               "DocumentMoniker": "C:\\Users\\312\\My project\\Game3Days\\Assets\\Scripts\\PlayerController.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerController.cs",
@@ -43,8 +76,7 @@
               "RelativeToolTip": "Assets\\Scripts\\PlayerController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-06T06:04:43.215Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-06T06:04:43.215Z"
             }
           ]
         }
